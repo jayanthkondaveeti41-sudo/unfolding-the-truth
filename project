@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Unfolding The Truth - Latest world, politics, tech and sports news updates.">
+    <meta name="author" content="Jayanth Kondaveeti">
+    <title>Unfolding The Truth</title>
+
+    <style>
+        /* Body & fonts */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background: linear-gradient(to bottom, #f7f7f7, #e2e2e2);
+        }
+
+        /* Skip link */
+        .skip-link {
+            position: absolute;
+            left: -999px;
+            top: -999px;
+        }
+        .skip-link:focus {
+            left: 10px;
+            top: 10px;
+            background: yellow;
+            padding: 10px;
+            z-index: 1000;
+        }
+
+        /* Header */
+        header {
+            padding: 20px;
+            background: #007BFF;
+            color: #fff;
+            text-align: center;
+        }
+        header mark {
+            background: #FFD700;
+            color: #000;
+            padding: 2px 6px;
+            border-radius: 3px;
+        }
+
+        /* Navigation */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+        }
+        nav a {
+            text-decoration: none;
+            color: #fff;
+            font-weight: bold;
+            transition: color 0.3s, transform 0.2s;
+        }
+        nav a:hover {
+            color: #FFD700;
+            transform: scale(1.1);
+        }
+
+        /* Breadcrumb nav */
+        nav[aria-label="Breadcrumb"] {
+            padding: 10px 20px;
+            background: #eee;
+        }
+        nav[aria-label="Breadcrumb"] ol {
+            list-style: none;
+            display: flex;
+            gap: 5px;
+        }
+        nav[aria-label="Breadcrumb"] li::after {
+            content: ">";
+            margin-left: 5px;
+        }
+        nav[aria-label="Breadcrumb"] li:last-child::after {
+            content: "";
+        }
+
+        /* Main content */
+        main {
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 1200px;
+            background: #fff;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        /* Article card */
+        article {
+            border: 1px solid #ccc;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: box-shadow 0.3s;
+        }
+        article:hover {
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        /* Figures & images */
+        figure img {
+            max-width: 100%;
+            border-radius: 8px;
+            display: block;
+            margin: 10px 0;
+        }
+
+        /* Aside styling */
+        aside {
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: #fff;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            padding: 20px;
+        }
+        footer a {
+            color: #fff;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        footer a:hover {
+            color: #FFD700;
+        }
+
+        /* Form styling */
+        form {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+        input[type="submit"] {
+            background: #007BFF;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            transition: background 0.3s, transform 0.2s;
+        }
+        input[type="submit"]:hover {
+            background: #0056b3;
+            transform: scale(1.05);
+        }
+
+        /* Breaking news */
+        .breaking-news {
+            background: #000;
+            color: #fff;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* Print styling */
+        @media print {
+            nav, aside, footer {
+                display: none;
+            }
+            body {
+                font-size: 12pt;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+<header id="home">
+    <h1>Unfolding The Truth</h1>
+    <p><mark>BREAKING: Something Has Happened</mark></p>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#world">World</a></li>
+            <li><a href="#politics">Politics</a></li>
+            <li><a href="#tech">Tech</a></li>
+            <li><a href="#sports">Sports</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<nav aria-label="Breadcrumb">
+    <ol>
+        <li><a href="#home">Home</a></li>
+        <li aria-current="page">Latest News</li>
+    </ol>
+</nav>
+
+<main id="main-content">
+<section id="world">
+    <h2>World News</h2>
+
+    <article>
+        <h3>US Sending Second Aircraft Carrier To Middle East Amid Iran Tensions</h3>
+        <figure>
+            <img src="https://c.ndtvimg.com/2026-02/0los8tgc_uss-gerald-r-for_625x300_14_February_26.jpeg?downsize=773:435"
+                 alt="USS Gerald R Ford aircraft carrier deployed to Middle East">
+            <figcaption>USS Gerald R. Ford deployed amid rising tensions.</figcaption>
+        </figure>
+        <p>The United States is deploying a second aircraft carrier to the Middle East amid escalating tensions with Iran.</p>
+        <p>Published on <time datetime="2026-02-14">February 14, 2026</time></p>
+        <address>By Jayanth Kondaveeti</address>
+    </article>
+
+    <article>
+        <h3>Trump Revokes Basis of U.S. Climate Regulation</h3>
+        <figure>
+            <img src="https://th-i.thgim.com/public/incoming/g34qzq/article70625838.ece/alternates/LANDSCAPE_1200/Trump_Climate_15919.jpg"
+                 alt="Donald Trump addressing media regarding climate regulation">
+            <figcaption>Policy shift impacts emission standards.</figcaption>
+        </figure>
+        <p>The administration has rolled back key climate regulations affecting vehicle emissions standards.</p>
+        <p>Published on <time datetime="2026-02-14">February 14, 2026</time></p>
+        <address>By Jayanth Kondaveeti</address>
+    </article>
+</section>
+
+<section id="politics">
+    <h2>Politics</h2>
+    <article>
+        <h3>TDP MLAs Meet DCM Kalyan</h3>
+        <figure>
+            <img src="https://cdn.gulte.com/wp-content/uploads/2026/02/pawan-TDP-MLAs-.jpg"
+                 alt="TDP MLAs meeting DCM Kalyan">
+            <figcaption>Political leaders during official meeting.</figcaption>
+        </figure>
+        <p>Several MLAs met DCM Kalyan highlighting key political developments.</p>
+        <p>Published on <time datetime="2026-02-14">February 14, 2026</time></p>
+        <address>By Jayanth Kondaveeti</address>
+    </article>
+</section>
+
+<section id="tech">
+    <h2>Tech News</h2>
+    <article>
+        <h3>Apple Unveils New iPhone</h3>
+        <figure>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTau-4MQi3k6dyDStlUWMl8C1ojcmgS4gfOvg&s"
+                 alt="Latest Apple iPhone model displayed on stage">
+            <figcaption>Apple introduces revolutionary features.</figcaption>
+        </figure>
+        <p>The latest iPhone features enhanced performance and design improvements.</p>
+        <p>Published on <time datetime="2026-02-14">February 14, 2026</time></p>
+        <address>By Jayanth Kondaveeti</address>
+    </article>
+</section>
+
+<section id="sports">
+    <h2>Sports News</h2>
+    <article>
+        <h3>India Wins Cricket World Cup</h3>
+        <figure>
+            <img src="https://cf-img-a-in.tosshub.com/lingo/itne/images/story/202503/67cfeda4d8af7-proud-indian-cricketers-return--to-take-week-off-ahead-of-ipl-110031685-16x9.jpg?size=948:533"
+                 alt="Indian cricket team celebrating World Cup victory">
+            <figcaption>Historic victory for India.</figcaption>
+        </figure>
+        <p>India secured a thrilling victory in the Cricket World Cup final.</p>
+        <p>Published on <time datetime="2026-02-14">February 14, 2026</time></p>
+        <address>By Jayanth Kondaveeti</address>
+    </article>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <form>
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="message">Message:</label><br>
+        <textarea id="message" name="message" rows="4" required></textarea><br><br>
+
+        <input type="submit" value="Submit">
+    </form>
+</section>
+
+</main>
+
+<footer>
+    <section>
+        <h2>About</h2>
+        <p>Daily Times delivers trusted news worldwide.</p>
+    </section>
+    <section>
+        <h2>Quick Links</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#politics">Politics</a></li>
+            <li><a href="#tech">Tech</a></li>
+            <li><a href="#sports">Sports</a></li>
+        </ul>
+    </section>
+    <section>
+        <h2>Contact Info</h2>
+        <address>
+            Hyderabad, India<br>
+            Email: info@dailytimes.com
+        </address>
+    </section>
+    <section>
+        <h2>Social Links</h2>
+        <ul>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Facebook</a></li>
+        </ul>
+    </section>
+</footer>
+
+</body>
+</html>
